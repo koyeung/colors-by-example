@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.101](https://github.com/koyeung/colors-by-example/compare/v0.1.100...v0.1.101) - 2026-12-02
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.1.100](https://github.com/koyeung/colors-by-example/compare/v0.1.99...v0.1.100) - 2026-11-02
 
 ### Other
