@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.102](https://github.com/koyeung/colors-by-example/compare/v0.1.101...v0.1.102) - 2027-01-02
+
+### Other
+
+- Merge pull request #198 from koyeung/dependabot/cargo/main/all-5edd9e380e
+
 ## [0.1.101](https://github.com/koyeung/colors-by-example/compare/v0.1.100...v0.1.101) - 2026-12-02
 
 ### Other
